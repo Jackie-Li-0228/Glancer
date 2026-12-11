@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "glancer"
+version = "0.1.0"
+description = "Glancer: An Online Judge for Closed-Loop Embodied Agents"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.4.0",
+    "transformers>=4.49.0",
+    "pillow>=10.0.0",
+    "numpy>=1.26.0",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+accel = [
+    "triton>=3.0.0",
+    "flash-linear-attention",
+]
+eval = [
+    "scikit-learn>=1.4.0",
+    "tqdm>=4.66.0",
+    "opencv-python>=4.8.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["glancer*"]
