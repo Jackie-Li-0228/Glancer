@@ -1,6 +1,6 @@
 # Glancer Failure Dataset
 
-The temporally labeled execution-anomaly dataset (**50,817 failure events** across RoboDojo, RoboTwin 2.0, and RoboCasa, plus **12,318 self-collected rollout videos** and **20,550 balanced 8-frame binary queries**) is hosted on Hugging Face:
+The temporally labeled execution-anomaly dataset (**50,817 failure events** across RoboDojo, RoboTwin 2.0, and RoboCasa, plus **12,318 self-collected rollout videos** and **20,550 balanced 8-frame binary queries**) will be hosted on Hugging Face:
 
 - **Dataset Repo:** Coming soon on Hugging Face
 

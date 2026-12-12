@@ -232,11 +232,14 @@ def main() -> None:
         weight_decay=float(opt_cfg["weight_decay"]),
     )
     warmup_steps = int(opt_cfg["warmup_steps"])
+    total_decay_steps = int(opt_cfg.get("total_decay_steps", max_steps))
 
     def lr_lambda(step: int) -> float:
         if step < warmup_steps:
             return float(step + 1) / float(max(1, warmup_steps))
-        return 1.0
+        denom = max(1, total_decay_steps - warmup_steps)
+        progress = min(1.0, float(step - warmup_steps) / float(denom))
+        return max(0.0, 1.0 - progress)
 
     scheduler = torch.optim.lr_scheduler.LambdaLR(optimizer, lr_lambda)
 

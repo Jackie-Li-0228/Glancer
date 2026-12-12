@@ -29,6 +29,7 @@ optimization:
   learning_rate: 5.0e-6
   weight_decay: 0.01
   warmup_steps: 32
+  total_decay_steps: 35000
   max_steps: 12000
   global_batch_size: 256
   micro_batch_size: 1
