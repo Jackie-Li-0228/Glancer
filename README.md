@@ -34,6 +34,7 @@ glancer/
 ├── glancer/          # Core query formatting, prompt templates, standard & accelerated inference
 ├── scripts/          # Quick-start demo and throughput benchmark scripts
 ├── eval/             # Offline benchmark evaluation suite and metric calculation
+├── train/            # Single-pass option-logit LoRA fine-tuning script and config
 ├── data/             # Failure dataset schema and download instructions
 ├── examples/         # Lightweight sample clips for quick verification
 ├── pyproject.toml
@@ -121,6 +122,10 @@ Glancer outputs a calibrated scalar probability $p_t \in [0, 1]$ per check. Beca
 ## Evaluation
 
 See [`eval/README.md`](eval/README.md) for benchmark preparation and reproduction commands.
+
+## Training
+
+See [`train/README.md`](train/README.md) and [`train/config.yaml`](train/config.yaml) for the single-pass option-logit LoRA fine-tuning recipe (`Qwen3.5-4B`, LoRA rank 32).
 
 ---
 

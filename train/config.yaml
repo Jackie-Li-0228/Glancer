@@ -1,0 +1,49 @@
+# Glancer-4B LoRA training configuration (matches paper Sec. 3.3 & Appendix)
+
+base_model: "Qwen/Qwen3.5-4B"
+dtype: "bfloat16"
+attn_implementation: "sdpa"
+gradient_checkpointing: true
+use_fast_kernels: false  # Set true if flash-linear-attention is installed
+
+lora:
+  r: 32
+  lora_alpha: 64
+  lora_dropout: 0.0
+  bias: "none"
+  target_modules:
+    - "q_proj"
+    - "k_proj"
+    - "v_proj"
+    - "o_proj"
+    - "gate_proj"
+    - "up_proj"
+    - "down_proj"
+    - "in_proj_qkv"
+    - "in_proj_z"
+    - "out_proj"
+    - "lm_head"
+
+optimization:
+  optimizer: "adamw"
+  learning_rate: 5.0e-6
+  weight_decay: 0.01
+  warmup_steps: 32
+  max_steps: 12000
+  global_batch_size: 256
+  micro_batch_size: 1
+  max_grad_norm: 1.0
+  seed: 42
+
+resolution:
+  min_pixels: 65536           # 256 x 256
+  max_pixels_default: 65536   # subtask completion, execution anomaly, causal/physical
+  max_pixels_spatial: 147456  # 384 x 384 for spatial reasoning queries
+
+# Paper Tab. 1 training mixture shares (for reference when building JSONL manifests)
+mixture_shares:
+  subtask_completion: 0.676
+  execution_anomaly: 0.024
+  spatial_reasoning: 0.150
+  causal_physical: 0.100
+  text_only_judgment: 0.050

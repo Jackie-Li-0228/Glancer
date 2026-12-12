@@ -27,6 +27,9 @@ eval = [
     "tqdm>=4.66.0",
     "opencv-python>=4.8.0",
 ]
+train = [
+    "peft>=0.15.0",
+]
 
 [tool.setuptools.packages.find]
 include = ["glancer*"]
