@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE & OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Credentials & local config
+.env
+.env.*
+*.key
+*.pem
+
+# Checkpoints, datasets, logs, outputs
+checkpoints/
+weights/
+outputs/
+logs/
+wandb/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.onnx
+*.engine
+*.parquet
+*.tar
+*.tar.gz
+*.zip
