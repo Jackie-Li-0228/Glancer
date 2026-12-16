@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://glancer-project.github.io"><img src="https://img.shields.io/badge/Project-Page-blue" alt="Project Page"></a>
-  <img src="https://img.shields.io/badge/arXiv-Coming%20Soon-b31b1b.svg" alt="arXiv Coming Soon">
+  <a href="https://arxiv.org/abs/2612.24607"><img src="https://img.shields.io/badge/arXiv-2612.24607-b31b1b.svg" alt="arXiv"></a>
   <a href="https://huggingface.co/AlexLi0228/Glancer-4B"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Glancer--4B-yellow" alt="Model Weights"></a>
   <a href="https://huggingface.co/datasets/AlexLi0228/Glancer-Anomaly-50K"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Glancer--Anomaly--50K-yellow" alt="Dataset"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License"></a>
@@ -23,7 +23,7 @@ With streaming inference acceleration, Glancer runs at **29.0 ms per check (34.5
 
 ## News
 
-- **[2026-12]** Project page, accelerated inference code, evaluation suite, model weights ([`AlexLi0228/Glancer-4B`](https://huggingface.co/AlexLi0228/Glancer-4B)), and failure dataset ([`AlexLi0228/Glancer-Anomaly-50K`](https://huggingface.co/datasets/AlexLi0228/Glancer-Anomaly-50K)) released.
+- **[2026-12]** Paper ([arXiv:2612.24607](https://arxiv.org/abs/2612.24607)), project page, accelerated inference code, evaluation suite, model weights ([`AlexLi0228/Glancer-4B`](https://huggingface.co/AlexLi0228/Glancer-4B)), and failure dataset ([`AlexLi0228/Glancer-Anomaly-50K`](https://huggingface.co/datasets/AlexLi0228/Glancer-Anomaly-50K)) released.
 
 ---
 
@@ -145,7 +145,7 @@ See [`train/README.md`](train/README.md) and [`train/config.yaml`](train/config.
   title   = {Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents},
   author  = {Xudong Li and Wenqi Guo and Yingxiang Xu and Xueyuan Wei and Kaiwen Song and
              Xijie Yang and Junting Dong and Haoyu Guo and Chunhua Shen and Mulin Yu and Tao Lu},
-  journal = {arXiv preprint},
+  journal = {arXiv preprint arXiv:2612.24607},
   year    = {2026}
 }
 ```
